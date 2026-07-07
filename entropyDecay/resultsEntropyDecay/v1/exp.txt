@@ -1,0 +1,2 @@
+
+Results obtained when factorizing the wavefunction with a fast entanglement leg with dimension 2

@@ -1,0 +1,2 @@
+/tqo/u/mfriasp/entanglementAndDynamics/non_quasiparticle/uMPS.py:215: RuntimeWarning: divide by zero encountered in true_divide
+  waveFunc = np.tensordot(waveFunc, np.diag(1/s)@np.conj(np.transpose(u)), axes = (-2, -1))

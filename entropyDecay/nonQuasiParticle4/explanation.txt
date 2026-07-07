@@ -1,0 +1,4 @@
+
+Results for the entropy decay in the pure transverse Iising model
+
+We try to disentangle something with a bond dimension 2, something with a larger fast dimension (4, results that contain string larger_dim), and something of dimension 2 which has different negativities fixed.
